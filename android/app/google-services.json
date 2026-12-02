@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767658368011",
+    "project_id": "umufasha-af8e8",
+    "storage_bucket": "umufasha-af8e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767658368011:android:d31856e33e4f6339007b0e",
+        "android_client_info": {
+          "package_name": "rw.capstone.umufasha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7MKyqmZQY6krRBcSMxW65Q20xqWqBUGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
