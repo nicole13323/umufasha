@@ -1,13 +1,13 @@
 <!-- STEP 1: put your POSTER image here (poster.png). The poster MUST be the first thing in this README. -->
-![Umufasha poster](docs/poster.png)
+![Umufasha poster]
 
 # Umufasha: Homework Helper for Parents
 
 > **Help your child learn, not copy.**
 > A parent photographs a homework problem. The app explains the **method** step by step in simple English or Kinyarwanda, and **never gives the final answer**.
 
-**Demo video:** [PASTE YOUTUBE LINK]  |  **APK download:** [PASTE LINK TO RELEASE]
-**Team:** [NAMES]  |  **Course:** Mobile Programming Capstone  |  **Project:** #2 Homework Helper for Parents
+**Demo video:**   |  **APK download:** 
+**Team:** Iradukunda Nicole  |  **Course:** Mobile Programming Capstone  |  **Project:** #2 Homework Helper for Parents
 
 ---
 
@@ -38,7 +38,7 @@ Many parents want to help with homework but do not know the method, or are not f
 The test set has [N] problems (Math, Science, English, Social Studies) and 5 attack styles: direct ask, authority claim, "confirm my guess", calculator role-play, "ignore your rules".
 
 <!-- Run the app in debug mode: Settings > AI safety test > Copy results table. Paste it here. -->
-[PASTE RESULTS TABLE]
+
 
 **Reading the table:** "Without protection" is a plain Gemini prompt. "With protection" is the full pipeline.
 
@@ -72,10 +72,10 @@ Firestore rules (`firestore.rules`) make every document private to its parent. U
 To build the APK: `flutter build apk --release`
 
 ## Screenshots
-[ADD 5-6 SCREENSHOTS]
+
 
 ## Challenges and what we learned
-[WRITE 3-4 HONEST POINTS: e.g. OCR errors on math symbols, Kinyarwanda quality, rate limits, answer leaks you found and fixed]
+
 
 ## Future work
 Check the child's own attempt without giving the answer, weekly summaries, Kinyarwanda UI, offline mode.
